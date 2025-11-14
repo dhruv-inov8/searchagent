@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+goodrich.db
+.env.*.local
+.vscode/
+.idea/

@@ -1,0 +1,10 @@
+httpx
+tenacity
+pydantic
+google-api-python-client
+google-auth
+tldextract
+python-dotenv
+orjson
+openai
+anthropic
